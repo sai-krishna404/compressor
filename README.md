@@ -51,3 +51,7 @@ Compressed images saved in 'compressed_images'
 
 - Transparent images (RGBA/P) are flattened to RGB, since the output is JPEG.
 - Very small images are capped at quality `1` rather than being resized further.
+
+## License
+
+Released under the [MIT License](LICENSE).
