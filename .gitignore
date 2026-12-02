@@ -1,0 +1,18 @@
+# Virtual environment
+venv1/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Ignore personal/sample images but keep the folders
+input/*
+!input/.gitkeep
+compressed_images/*
+!compressed_images/.gitkeep
